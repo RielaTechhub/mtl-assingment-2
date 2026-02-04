@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> construction company</title>
+</head>
+<body>
+    <h1>Gabriel Construction company</h1>
+    <p>Welcome to Gabriel Construction company.  We don't just make homes and work places but memories
+     that have pleasant exprencies with professionalism. Please kindly fill the form below to book an appointment with us.</p>
+<br>
+ <form action="">
+    <label for="Clientname">Client Name</label>
+    <input type="text" id ="Clientname" name="Clientname">
+    <br>
+
+    <label for="">Phone Number</label>
+    <input type="number" name="Phonenumber" id="Phonenumber">
+    <br>
+
+    <label for="locationforproject">Location for Project</label>
+    <br>
+    <select name="Location" id="required">
+        <option value="Abuja">Abuja (Gwagwalada)</option>
+        <option value="Anambra">Awka (Micheal Estate)</option>
+        <option value="Lagos">Lagos (Ikeja)</option>
+        <option value="Ibadan">Ibadan (Oyo)</option>
+        <option value="Port Harcourt">Port Harcourt (Rivers)</option>
+        <option value="Enugu">Enugu(Trans-ekulu)</option>
+    </select>
+    <br>
+
+    <label for="Projection Description"></label>
+    <textarea name="projectdesc" id="" cols="30" rows="5" required></textarea>
+    <br>
+
+    <label for="">Project Type</label>
+    <br>
+
+    <input type="Radio" name="type" value="residential" required>
+    <label for="">residential (home)</label>
+    <br>
+    <input type="Radio" name="type" value="commercial" required>
+    <label for="">commmercial (office/Shop)</label>
+    <br>
+
+    <label for="">Services Required</label>
+    <br>
+
+    <input type="checkbox" name="services" value="building">
+    <label for="">Full Building Construction</label>
+    <br>
+    <input type="checkbox" name="services" value="Renovation" required>
+    <label for="">Renovation and Repairs</label>
+    <br>
+    <input type="checkbox" name="services" value="Interior design">
+    <label for="">Interior Design</label>
+    <br>
+    <label for="">preferred Consultation Date</label>
+    <input type="datetime-local" name="consultdate" required>
+    <br>
+
+    <label for="">upload site Plan/P</label>
+    <input type="file" name="siteplan" id="siteplan" required>
+    <br>
+    <br>
+    <button>submit</button>
+
+    <br>
+    
+    
+    <label for=""><strong>Our Recent Work:</strong></label>
+    <br>
+    <img src="resources/construction_site.jpg" alt="Completed building project" width="600">
+    <br>
+    <video src="resources/site_walkthrough.mp4" width="600" controls loop></video>
+    <br>
+    <label for="">Listen to our client testimonials:</label>
+    <br>
+    <audio src="resources/client_review.mp3" controls loop></audio>
+ </form>
+
+</body>
+</html>
